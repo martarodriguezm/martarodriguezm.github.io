@@ -315,6 +315,12 @@ a:hover {
   margin-bottom: 0;
 }
 
+.section-intro {
+  margin-top: -1.25rem;
+  margin-bottom: 2rem;
+  color: var(--text-muted);
+}
+
 .text-link {
   display: inline-flex;
   align-items: center;
